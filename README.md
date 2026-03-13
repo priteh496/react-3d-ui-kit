@@ -13,9 +13,9 @@
 [![GitHub Stars](https://img.shields.io/github/stars/yourusername/three-lab?color=f97316&style=flat-square)](https://github.com/yourusername/three-lab)
 [![License: MIT](https://img.shields.io/badge/License-MIT-white?style=flat-square)](LICENSE)
 
-[**Live Demo →**](https://three-lab.vercel.app) · [NPM Package](https://www.npmjs.com/package/@three-lab/ui) · [Report Bug](https://github.com/yourusername/three-lab/issues) · [Request Feature](https://github.com/yourusername/three-lab/issues)
+[**Live Demo →**]([https://three-lab.vercel.app](https://three-lab-ui.netlify.app/)) · [NPM Package](https://www.npmjs.com/package/@three-lab/ui) · [Report Bug](https://github.com/yourusername/three-lab/issues) · [Request Feature](https://github.com/yourusername/three-lab/issues)
 
-![three-lab demo](https://three-lab-ui.netlify.app/)
+![three-lab demo](https://via.placeholder.com/900x480/050510/6ee7f7?text=Live+Demo+Screenshot)
 
 </div>
 
