@@ -15,7 +15,7 @@
 
 [**Live Demo →**](https://three-lab.vercel.app) · [NPM Package](https://www.npmjs.com/package/@three-lab/ui) · [Report Bug](https://github.com/yourusername/three-lab/issues) · [Request Feature](https://github.com/yourusername/three-lab/issues)
 
-![three-lab demo](https://via.placeholder.com/900x480/050510/6ee7f7?text=Live+Demo+Screenshot)
+![three-lab demo](https://three-lab-ui.netlify.app/)
 
 </div>
 
